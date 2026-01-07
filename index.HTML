@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BusinessPro</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="font-sans text-gray-800">
+
+<!-- Navbar -->
+<nav class="bg-gray-800 text-white p-4 flex justify-between items-center fixed w-full z-10">
+  <div class="text-2xl font-bold">BusinessPro</div>
+  <div class="space-x-6">
+    <a href="#home" class="hover:text-yellow-400">Home</a>
+    <a href="#services" class="hover:text-yellow-400">Services</a>
+    <a href="#about" class="hover:text-yellow-400">About</a>
+    <a href="#portfolio" class="hover:text-yellow-400">Portfolio</a>
+    <a href="#contact" class="hover:text-yellow-400">Contact</a>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="bg-blue-600 text-white h-screen flex flex-col justify-center items-center text-center px-4">
+  <h1 class="text-5xl md:text-6xl font-bold mb-6">Grow Your Business With Us</h1>
+  <p class="text-xl md:text-2xl mb-6 max-w-2xl">We provide professional services to help your business reach new heights.</p>
+  <a href="#contact" class="bg-yellow-400 text-gray-900 px-8 py-4 rounded-lg font-semibold hover:bg-yellow-500 transition">Get Started</a>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="py-20 bg-gray-100 text-center">
+  <h2 class="text-4xl font-bold mb-12">Our Services</h2>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+    <div class="bg-white p-8 rounded-lg shadow hover:shadow-lg transition">
+      <h3 class="text-2xl font-bold mb-3">Consulting</h3>
+      <p>Expert advice to grow your business efficiently and effectively.</p>
+    </div>
+    <div class="bg-white p-8 rounded-lg shadow hover:shadow-lg transition">
+      <h3 class="text-2xl font-bold mb-3">Web Development</h3>
+      <p>Modern websites tailored to your brand and audience.</p>
+    </div>
+    <div class="bg-white p-8 rounded-lg shadow hover:shadow-lg transition">
+      <h3 class="text-2xl font-bold mb-3">Marketing</h3>
+      <p>Strategies to expand your reach and boost customer engagement.</p>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-20 text-center px-4">
+  <h2 class="text-4xl font-bold mb-6">About Us</h2>
+  <p class="max-w-3xl mx-auto text-lg mb-6">
+    We are a dedicated team helping businesses succeed with innovative solutions. Our goal is to drive growth and deliver measurable results.
+  </p>
+  <p class="max-w-3xl mx-auto text-lg">
+    Our team has years of experience in consulting, web development, and marketing. We focus on quality, efficiency, and client satisfaction.
+  </p>
+</section>
+
+<!-- Portfolio Section -->
+<section id="portfolio" class="py-20 bg-gray-100 text-center">
+  <h2 class="text-4xl font-bold mb-12">Portfolio</h2>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+    <div class="rounded overflow-hidden shadow hover:shadow-lg transition">
+      <img src="https://via.placeholder.com/400x250" alt="Project 1" class="w-full">
+      <h3 class="text-xl font-bold mt-4 mb-2">Project One</h3>
+      <p>Website design for a startup business.</p>
+    </div>
+    <div class="rounded overflow-hidden shadow hover:shadow-lg transition">
+      <img src="https://via.placeholder.com/400x250" alt="Project 2" class="w-full">
+      <h3 class="text-xl font-bold mt-4 mb-2">Project Two</h3>
+      <p>Marketing campaign for a small business.</p>
+    </div>
+    <div class="rounded overflow-hidden shadow hover:shadow-lg transition">
+      <img src="https://via.placeholder.com/400x250" alt="Project 3" class="w-full">
+      <h3 class="text-xl font-bold mt-4 mb-2">Project Three</h3>
+      <p>Consulting project that boosted revenue by 30%.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-20 text-center px-4">
+  <h2 class="text-4xl font-bold mb-6">Contact Us</h2>
+  <p class="mb-6">Have questions or want to start a project? Reach out to us!</p>
+  <form class="max-w-xl mx-auto space-y-4">
+    <input type="text" placeholder="Name" class="w-full p-4 rounded border border-gray-300">
+    <input type="email" placeholder="Email" class="w-full p-4 rounded border border-gray-300">
+    <textarea placeholder="Message" class="w-full p-4 rounded border border-gray-300"></textarea>
+    <button type="submit" class="bg-blue-600 text-white px-8 py-4 rounded hover:bg-blue-700 transition font-semibold">Send Message</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-800 text-white text-center py-6">
+  &copy; 2026 BusinessPro. All rights reserved.
+</footer>
+
+</body>
+</html>
